@@ -6,7 +6,7 @@ import academy.kt.GenerateInterface
 
 class User(val id: String)
 
-@academy.kt.GenerateInterface("TestRepository")
+@GenerateInterface("TestRepository")
 class RealTestRepository {
     fun a() {}
 }
